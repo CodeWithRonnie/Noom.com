@@ -1,0 +1,65 @@
+/* Main SCSS file for Noom Theme */
+
+// Import variables and base styles
+@import 'variables';
+@import 'base';
+
+// Import components
+@import '../components/modules/Hero/Hero.module';
+
+// Global styles
+:global {
+  // Button styles (needed for HubSpot's rich text editor)
+  .btn {
+    display: inline-block;
+    font-weight: 600;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    user-select: none;
+    border: 2px solid transparent;
+    padding: 0.5rem 1.5rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    border-radius: 9999px;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+    
+    &-primary {
+      background-color: #FF6B6B;
+      color: white;
+      
+      &:hover {
+        background-color: #D2483B;
+        text-decoration: none;
+      }
+    }
+    
+    &-outline {
+      background-color: transparent;
+      border-color: #4A90E2;
+      color: #4A90E2;
+      
+      &:hover {
+        background-color: #4A90E2;
+        color: white;
+        text-decoration: none;
+      }
+    }
+  }
+  
+  // Container class
+  .container {
+    width: 100%;
+    padding-right: 1rem;
+    padding-left: 1rem;
+    margin-right: auto;
+    margin-left: auto;
+    max-width: 1280px;
+  }
+  
+  // Section class
+  .section {
+    padding: 4rem 0;
+  }
+}

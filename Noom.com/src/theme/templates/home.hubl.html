@@ -1,0 +1,19 @@
+<!--
+  templateType: page
+  isAvailableForNewContent: true
+  label: Home
+-->
+{% extends "./layouts/base.hubl.html" %}
+
+{% block body %}
+  {# Hero Section #}
+  {% module "hero" path="../components/modules/Hero" %}
+
+  {# Other sections will be added here as components are converted #}
+  <div class="section">
+    <div class="container">
+      <h2>Additional Sections Coming Soon</h2>
+      <p>We're working on converting the remaining sections to use our new CSS system.</p>
+    </div>
+  </div>
+{% endblock body %}

@@ -1,0 +1,25 @@
+{
+  "name": "noom-theme",
+  "version": "1.0.0",
+  "description": "Noom Theme with Custom CSS",
+  "scripts": {
+    "start": "hs-cms-dev-server .",
+    "build": "node build.js",
+    "build:watch": "nodemon --watch styles --ext scss --exec \"npm run build\"",
+    "dev": "npm-run-all --parallel build:watch start",
+    "deploy": "npm run build && hs project upload"
+  },
+  "type": "module",
+  "keywords": ["hubspot", "theme", "noom"],
+  "dependencies": {
+    "@hubspot/cms-components": "latest",
+    "react": "^18"
+  },
+  "devDependencies": {
+    "@hubspot/cms-dev-server": "latest",
+    "fs-extra": "^10.0.0",
+    "node-sass": "^7.0.1",
+    "nodemon": "^2.0.15",
+    "npm-run-all": "^4.1.5"
+  }
+}

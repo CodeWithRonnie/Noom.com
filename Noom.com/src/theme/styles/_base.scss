@@ -1,0 +1,142 @@
+/* Base Styles */
+:root {
+  // Export CSS variables for use in components
+  @each $key, $value in $color-variables {
+    --color-#{$key}: #{$value};
+  }
+  
+  @each $key, $value in $spacing {
+    --spacing-#{$key}: #{$value};
+  }
+  
+  @each $key, $value in $border-radius {
+    --rounded-#{$key}: #{$value};
+  }
+  
+  @each $key, $value in $shadows {
+    --shadow-#{$key}: #{$value};
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-sans;
+  color: $color-text;
+  background-color: $color-white;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// Typography
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+  margin-top: 0;
+  margin-bottom: $spacing-4;
+}
+
+h1 { font-size: 3rem; }
+h2 { font-size: 2.25rem; }
+h3 { font-size: 1.5rem; }
+h4 { font-size: 1.25rem; }
+
+p {
+  margin-top: 0;
+  margin-bottom: $spacing-4;
+}
+
+a {
+  color: $color-primary;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  
+  &:hover {
+    color: darken($color-primary, 10%);
+    text-decoration: underline;
+  }
+}
+
+// Images
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+// Buttons
+.btn {
+  display: inline-block;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+  user-select: none;
+  border: 2px solid transparent;
+  padding: 0.5rem 1.5rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  border-radius: $rounded-full;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+  
+  &-primary {
+    background-color: $color-primary;
+    color: $color-white;
+    
+    &:hover {
+      background-color: darken($color-primary, 10%);
+      text-decoration: none;
+    }
+  }
+  
+  &-outline {
+    background-color: transparent;
+    border-color: $color-secondary;
+    color: $color-secondary;
+    
+    &:hover {
+      background-color: $color-secondary;
+      color: $color-white;
+      text-decoration: none;
+    }
+  }
+}
+
+// Layout Utilities
+.container {
+  width: 100%;
+  padding-right: $spacing-4;
+  padding-left: $spacing-4;
+  margin-right: auto;
+  margin-left: auto;
+  max-width: 1280px;
+}
+
+.section {
+  padding: $spacing-16 0;
+}
+
+// Responsive utilities
+@mixin respond-to($breakpoint) {
+  @if map-has-key($breakpoints, $breakpoint) {
+    @media (min-width: map-get($breakpoints, $breakpoint)) {
+      @content;
+    }
+  } @else {
+    @warn "Unknown breakpoint: #{$breakpoint}.";
+  }
+}
