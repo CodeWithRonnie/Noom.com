@@ -1,15 +1,14 @@
 import { ModuleFields, TextField, ImageField } from '@hubspot/cms-components/fields';
 import React from 'react';
-import styles from './Hero.module.scss';
 
 export function Component({ fieldValues }) {
   return (
-    <section className={styles.hero}>
-      <div className={styles.container}>
-        <div className={styles.heroContent}>
+    <section className="hero">
+      <div className="container">
+        <div className="hero-content">
           <h1>{fieldValues.headline}</h1>
-          <p className={styles.heroSubheadline}>{fieldValues.subheadline}</p>
-          <div className={styles.heroCta}>
+          <p className="hero-subheadline">{fieldValues.subheadline}</p>
+          <div className="hero-cta">
             <a href={fieldValues.primaryCtaUrl} className="btn btn-primary">
               {fieldValues.primaryCtaText}
             </a>
@@ -18,13 +17,12 @@ export function Component({ fieldValues }) {
             </a>
           </div>
         </div>
-        <div className={styles.heroImage}>
+        <div className="hero-image">
           <img 
             src={fieldValues.image.src} 
             alt={fieldValues.image.alt} 
             width={fieldValues.image.width} 
             height={fieldValues.image.height}
-            className="img-fluid"
           />
         </div>
       </div>
