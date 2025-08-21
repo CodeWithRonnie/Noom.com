@@ -1,0 +1,52 @@
+{% require_css %}
+<link rel="stylesheet" href="{{ get_asset_url('./modules/Hero/hero.css') }}">
+{% end_require_css %}
+
+<section class="hero-section">
+  <div class="hero-container">
+    <div class="hero-content">
+      <h1 class="hero-title">{{ module.headline }}</h1>
+      <p class="hero-subtitle">{{ module.subheadline }}</p>
+      <div class="hero-cta-wrapper">
+        {% if module.primary_cta_text and module.primary_cta_url %}
+          <a href="{{ module.primary_cta_url }}" class="btn btn-primary">
+            {{ module.primary_cta_text }}
+          </a>
+        {% endif %}
+        {% if module.secondary_cta_text and module.secondary_cta_url %}
+          <a href="{{ module.secondary_cta_url }}" class="btn btn-secondary">
+            {{ module.secondary_cta_text }}
+          </a>
+        {% endif %}
+      </div>
+    </div>
+    {% if module.hero_image.src %}
+      <div class="hero-image">
+        <img src="{{ module.hero_image.src }}" 
+             alt="{{ module.hero_image.alt }}" 
+             width="{{ module.hero_image.width }}" 
+             height="{{ module.hero_image.height }}">
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% require_js %}
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    // Add any interactive functionality here
+    const heroSection = document.querySelector('.hero-section');
+    if (heroSection) {
+      // Fade in animation
+      heroSection.style.opacity = '0';
+      heroSection.style.transform = 'translateY(20px)';
+      
+      setTimeout(() => {
+        heroSection.style.transition = 'all 0.8s ease-out';
+        heroSection.style.opacity = '1';
+        heroSection.style.transform = 'translateY(0)';
+      }, 100);
+    }
+  });
+</script>
+{% end_require_js %}

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "headline",
+    "name": "headline",
+    "label": "Hero Headline",
+    "required": true,
+    "locked": false,
+    "type": "text",
+    "default": "Transform your health with personalized coaching"
+  },
+  {
+    "id": "subheadline", 
+    "name": "subheadline",
+    "label": "Hero Subheadline",
+    "required": false,
+    "locked": false,
+    "type": "richtext",
+    "default": "Join millions who have achieved lasting weight loss and improved health with Noom's psychology-based approach."
+  },
+  {
+    "id": "primary_cta_text",
+    "name": "primary_cta_text", 
+    "label": "Primary CTA Text",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Start Your Journey"
+  },
+  {
+    "id": "primary_cta_url",
+    "name": "primary_cta_url",
+    "label": "Primary CTA URL", 
+    "required": false,
+    "locked": false,
+    "type": "url",
+    "default": "/get-started"
+  },
+  {
+    "id": "secondary_cta_text",
+    "name": "secondary_cta_text",
+    "label": "Secondary CTA Text",
+    "required": false,
+    "locked": false,
+    "type": "text", 
+    "default": "Learn More"
+  },
+  {
+    "id": "secondary_cta_url",
+    "name": "secondary_cta_url",
+    "label": "Secondary CTA URL",
+    "required": false,
+    "locked": false,
+    "type": "url",
+    "default": "/about"
+  },
+  {
+    "id": "hero_image",
+    "name": "hero_image",
+    "label": "Hero Image",
+    "required": false,
+    "locked": false,
+    "type": "image",
+    "default": {
+      "src": "https://www.noom.com/wp-content/uploads/2023/01/noom-hero-image.jpg",
+      "alt": "Noom app interface showing personalized coaching",
+      "width": 600,
+      "height": 400
+    }
+  }
+]
