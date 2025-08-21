@@ -6,22 +6,47 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        // Primary colors
+        // Noom brand colors
+        coral: {
+          DEFAULT: '#FF6B6B',
+          50: '#FFF5F5',
+          100: '#FED7D7',
+          200: '#FEB2B2',
+          300: '#FC8181',
+          400: '#F56565',
+          500: '#FF6B6B',
+          600: '#D2483B',
+          700: '#B03B2F',
+          800: '#822727',
+          900: '#63171B',
+        },
+        // Primary colors (alias to coral)
         primary: {
           DEFAULT: '#FF6B6B',
           500: '#FF6B6B',
           600: '#D2483B',
           700: '#B03B2F',
         },
-        // Secondary colors
+        // Secondary colors - Noom blue
         secondary: {
           DEFAULT: '#4A90E2',
           500: '#4A90E2',
+          600: '#357ABD',
+          700: '#2C5282',
         },
-        // Accent colors
+        // Accent colors - Noom teal
         accent: {
           DEFAULT: '#50E3C2',
           500: '#50E3C2',
+          600: '#38B2AC',
+          700: '#319795',
+        },
+        // Noom green for success states
+        success: {
+          DEFAULT: '#48BB78',
+          500: '#48BB78',
+          600: '#38A169',
+          700: '#2F855A',
         },
         // Text and background colors
         dark: '#2D3748',
@@ -29,6 +54,17 @@ module.exports = {
         text: {
           primary: '#2D3748',
           secondary: '#718096',
+        },
+        // Additional Noom brand colors
+        orange: {
+          DEFAULT: '#FFA500',
+          500: '#FFA500',
+          600: '#FF8C00',
+        },
+        purple: {
+          DEFAULT: '#9F7AEA',
+          500: '#9F7AEA',
+          600: '#805AD5',
         },
       },
       fontFamily: {
